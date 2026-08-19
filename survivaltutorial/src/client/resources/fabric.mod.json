@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "survivaltutorial",
+  "version": "${version}",
+
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.yourname.survivaltutorial.client.SurvivalTutorialClient"
+    ]
+  },
+  "mixins": []
+}
